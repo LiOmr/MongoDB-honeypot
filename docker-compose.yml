@@ -1,0 +1,17 @@
+services:
+  mongo_honeypot:
+    user: "0:0"
+    build: .
+    ports:
+    - "127.0.0.1:27017:27017"
+
+    environment:
+    - LISTEN_ADDR=0.0.0.0:27017
+    - LOG_PATH=/data/events.jsonl
+
+    volumes:
+      - hp_data:/data
+    restart: unless-stopped
+
+volumes:
+  hp_data:

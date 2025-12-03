@@ -1,0 +1,11 @@
+mongo-honeypot
+honeypot
+*.exe
+
+data/
+*.jsonl
+
+.env
+.DS_Store
+
+*.test
