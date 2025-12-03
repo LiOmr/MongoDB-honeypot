@@ -39,10 +39,12 @@
 Просмотр логов
 ```bash
 docker compose exec mongo_honeypot sh -lc 'tail -n 100 /data/events.jsonl'
+```
 
 Security логи
 ```bash
 docker compose exec mongo_honeypot sh -lc 'grep -E "\"type\":\"sec_" /data/events.jsonl | tail -n 200'
+```
 
 Мин имитация CRUD (пример)
 ```bash
@@ -51,7 +53,7 @@ mongosh "mongodb://127.0.0.1:27017/test" --eval 'db.users.insertMany([{name:"a"}
 mongosh "mongodb://127.0.0.1:27017/test" --eval 'db.users.find()'
 mongosh "mongodb://127.0.0.1:27017/test" --eval 'db.users.updateMany({}, {$set:{pwned:true}})'
 mongosh "mongodb://127.0.0.1:27017/test" --eval 'db.users.deleteMany({})'
-
+```
 
 
 
