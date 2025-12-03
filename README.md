@@ -32,7 +32,7 @@
 - `sec_nosql_injection` — признаки NoSQLi/обхода.
 
 - `sec_cve_2013_1892_attempt` — совпадение с CVE-подобной сигнатурой.
-- 
+  
 - `sec_ransom_note` — признаки ransom-записки (подозрительное имя коллекции типа `READ_ME`, наличие BTC/crypto-адресов, фразы “send 0.05 BTC”, “recover your data”, “database is backed up” и т.п.).
 
 
